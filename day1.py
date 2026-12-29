@@ -1,4 +1,4 @@
-# Day 1 - 30DaysOfPython Challenge
+# Day 1 - 30DaysOfPython Challenge: Introduction
 
 print("Hello World!")   # print hello world
 

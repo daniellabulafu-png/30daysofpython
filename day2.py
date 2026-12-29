@@ -1,6 +1,6 @@
-import math
+# Day 2 - 30DaysOfPython Challenge: Variables and built in functions
 
-# Day 2 - 30DaysOfPython Challenge
+import math
 
 # Exercise 1, Level 1
 

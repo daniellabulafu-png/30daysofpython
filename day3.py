@@ -1,4 +1,5 @@
-# Day 3 - 30DaysOfPython Challenge
+# Day 3 - 30DaysOfPython Challenge: Operations
+
 
 import math
 
